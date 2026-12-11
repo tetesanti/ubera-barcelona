@@ -167,6 +167,7 @@ footer .sig{font-family:var(--display);font-weight:700;letter-spacing:.14em;
 button.pay[data-copy]{justify-content:center;flex-wrap:wrap}
 button.pay[data-copy] .bizum-number[hidden]{display:none}
 .revolut{background:#F5F7FB;color:#101319}.revolut-qr{display:block;width:160px;margin:12px auto 0}.revolut-qr img{display:block;width:100%;height:auto;border-radius:12px}
+.travelity-brand{display:block;width:160px;height:160px;object-fit:contain;margin:16px auto 10px}.instagram-pending{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:320px;margin:12px auto;padding:14px;border:1px solid #E1306C;border-radius:12px;background:linear-gradient(110deg,#833AB4,#E1306C,#F77737);color:#fff;font-size:16px;font-weight:700;cursor:default;opacity:.72}
 </style>
 </head>
 <body>
@@ -295,7 +296,8 @@ button.pay[data-copy] .bizum-number[hidden]{display:none}
   </section>
   <footer>
     <p data-t="foot"></p>
-    <p class="sig">Travely</p>
+    <img class="travelity-brand" src="travelity-logo.png" alt="Travelity Barcelona" width="160" height="160">
+    <button type="button" class="instagram-pending" disabled aria-disabled="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg><span>Instagram</span></button>
     <p style="margin-top:12px"><strong data-t="contact_email">Correo de contacto</strong></p>
     <p><a href="mailto:travelityapp@gmail.com" style="color:var(--amber)">travelityapp@gmail.com</a></p>
   </footer>
