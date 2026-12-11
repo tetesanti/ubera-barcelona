@@ -163,6 +163,8 @@ footer{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);
 footer .sig{font-family:var(--display);font-weight:700;letter-spacing:.14em;
   text-transform:uppercase;font-size:12px;color:var(--amber);margin-top:8px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.caveat[data-t="sos_hint"]{font-size:20px;font-weight:800;color:#FF6266;line-height:1.35;text-align:center;margin-top:12px}
+button.pay[data-copy]{justify-content:center}
 </style>
 </head>
 <body>
@@ -187,6 +189,28 @@ footer .sig{font-family:var(--display);font-weight:700;letter-spacing:.14em;
       <p data-t="hero_ask"></p>
     </div>
   </header>
+
+  <section>
+    <h2 data-t="s_help"></h2>
+    <div class="sos">
+      <a href="tel:112"><b>112</b><span data-t="sos1"></span></a>
+      <a href="tel:091"><b>091</b><span data-t="sos2"></span></a>
+      <a href="tel:092"><b>092</b><span data-t="sos3"></span></a>
+    </div>
+    <p class="caveat" data-t="sos_hint"></p>
+  </section>
+
+  <section>
+    <h2 data-t="s_map"></h2>
+    <a href="mapa/" class="mapa-card">
+      <span class="mapa-pin" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      </span>
+      <span class="mapa-num">273</span>
+      <span class="mapa-desc" data-t="map_desc"></span>
+      <span class="mapa-cta" data-t="map_btn"></span>
+    </a>
+  </section>
 
   <section>
     <h2 data-t="s_tips"></h2>
@@ -226,27 +250,9 @@ footer .sig{font-family:var(--display);font-weight:700;letter-spacing:.14em;
     <p class="caveat" data-t="f_caveat"></p>
   </section>
 
-  <section>
-    <h2 data-t="s_help"></h2>
-    <div class="sos">
-      <a href="tel:112"><b>112</b><span data-t="sos1"></span></a>
-      <a href="tel:091"><b>091</b><span data-t="sos2"></span></a>
-      <a href="tel:092"><b>092</b><span data-t="sos3"></span></a>
-    </div>
-    <p class="caveat" data-t="sos_hint"></p>
-  </section>
 
-  <section>
-    <h2 data-t="s_map"></h2>
-    <a href="mapa/" class="mapa-card">
-      <span class="mapa-pin" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
-      </span>
-      <span class="mapa-num">273</span>
-      <span class="mapa-desc" data-t="map_desc"></span>
-      <span class="mapa-cta" data-t="map_btn"></span>
-    </a>
-  </section>
+
+
 
   <section>
     <h2 data-t="s_uber"></h2>
@@ -271,7 +277,7 @@ footer .sig{font-family:var(--display);font-weight:700;letter-spacing:.14em;
 
       <div class="pays">
         <button class="btn btn-primary pay" data-copy="640236547">
-          <span data-t="bizum">Bizum</span><span class="pv">640 236 547</span>
+          <span data-t="bizum">Bizum</span>
         </button>
         <a class="btn btn-secondary pay" href="https://paypal.me/santiagotriguero" target="_blank" rel="noopener">
           <span data-t="paypal">PayPal</span><span class="pv">paypal.me/santiagotriguero</span>
@@ -285,6 +291,8 @@ footer .sig{font-family:var(--display);font-weight:700;letter-spacing:.14em;
   <footer>
     <p data-t="foot"></p>
     <p class="sig">Travely</p>
+    <p style="margin-top:12px"><strong>Travelity App</strong></p>
+    <p><a href="mailto:travelityapp@gmail.com" style="color:var(--amber)">travelityapp@gmail.com</a></p>
   </footer>
 
   <div style="text-align:center;margin-top:40px;margin-bottom:40px">
@@ -344,7 +352,7 @@ const T = {
   "sos_hint": "Toca el número para llamar directamente.",
   "s_uber": "Uber y VTC",
   "uber": "Usa siempre Uber o un VTC con licencia: el conductor te lleva de forma segura y legal. <span class=\"warn\">No subas nunca a un vehículo sin licencia.</span>",
-  "s_map": "Mapa de Barcelona",
+  "s_map": "Mapa interactivo de Barcelona",
   "map_desc": "Sitios verificados uno a uno por tu conductor. Restaurantes, playas, qué ver, seguridad y más.",
   "sos_thanks": "Cada ayuda cuenta",
   "s_video": "El vídeo",
@@ -417,7 +425,7 @@ const T = {
   "ngo_btn": "Donar a l'entitat",
   "foot": "Gaudeix de Barcelona i tingues una estada segura.",
   "sos_thanks": "Cada ajuda compta",
-  "s_map": "Mapa de Barcelona",
+  "s_map": "Mapa interactiu de Barcelona",
   "map_desc": "Llocs verificats un a un per en El conductor, la teva guia. Restaurants, platges, què veure, seguretat i més.",
   "map_btn": "Veure el mapa",
   "bizum": "Bizum",
@@ -458,7 +466,7 @@ const T = {
   "sos_hint": "Tap a number to call straight away.",
   "s_uber": "Uber &amp; VTC",
   "uber": "Always use Uber or a licensed VTC: the driver takes you safely and legally. <span class=\"warn\">Never get into an unlicensed vehicle.</span>",
-  "s_map": "Barcelona Map",
+  "s_map": "Interactive map of Barcelona",
   "map_desc": "Places checked one by one by the driver. Restaurants, beaches, things to see, safety and more.",
   "sos_thanks": "Every help counts",
   "s_video": "The video",
@@ -531,7 +539,7 @@ const T = {
   "ngo_btn": "Faire un don à l'association",
   "foot": "Profitez de Barcelone et passez un séjour en toute sécurité.",
   "sos_thanks": "Chaque aide compte",
-  "s_map": "Carte de Barcelone",
+  "s_map": "Carte interactive de Barcelone",
   "map_desc": "Lieux vérifiés un par un par le chauffeur, votre chauffeur. Restaurants, plages, à voir, sécurité et plus.",
   "map_btn": "Voir la carte",
   "bizum": "Bizum",
@@ -588,7 +596,7 @@ const T = {
   "ngo_btn": "An die Organisation spenden",
   "foot": "Genieß Barcelona und hab einen sicheren Aufenthalt.",
   "sos_thanks": "Jede Hilfe zählt",
-  "s_map": "Barcelona-Karte",
+  "s_map": "Interaktive Barcelona-Karte",
   "map_desc": "Orte, die Dein Fahrer ist dein Leitfaden, einzeln geprüft hat. Restaurants, Strände, Sehenswürdigkeiten, Sicherheit und mehr.",
   "map_btn": "Karte öffnen",
   "bizum": "Bizum",
@@ -645,7 +653,7 @@ const T = {
   "ngo_btn": "Dona all'associazione",
   "foot": "Goditi Barcellona e fai un soggiorno sicuro.",
   "sos_thanks": "Ogni aiuto conta",
-  "s_map": "Mappa di Barcellona",
+  "s_map": "Mappa interattiva di Barcellona",
   "map_desc": "Luoghi verificati uno a uno da Il conducente, la tua guida. Ristoranti, spiagge, cosa vedere, sicurezza e altro.",
   "map_btn": "Apri la mappa",
   "bizum": "Bizum",
@@ -702,7 +710,7 @@ const T = {
   "ngo_btn": "Doar para a instituição",
   "foot": "Aproveite Barcelona e tenha uma estadia segura.",
   "sos_thanks": "Cada ajuda conta",
-  "s_map": "Mapa de Barcelona",
+  "s_map": "Mapa interativo de Barcelona",
   "map_desc": "Locais verificados um a um pelo motorista, o teu motorista. Restaurantes, praias, o que ver, segurança e mais.",
   "map_btn": "Ver o mapa",
   "bizum": "Bizum",
@@ -759,7 +767,7 @@ const T = {
   "ngo_btn": "Doneer aan de organisatie",
   "foot": "Geniet van Barcelona en heb een veilig verblijf.",
   "sos_thanks": "Elke hulp telt",
-  "s_map": "Kaart van Barcelona",
+  "s_map": "Interactieve kaart van Barcelona",
   "map_desc": "Plekken één voor één gecheckt door de chauffeur, je chauffeur. Restaurants, stranden, bezienswaardigheden, veiligheid en meer.",
   "map_btn": "Bekijk de kaart",
   "bizum": "Bizum",
@@ -816,7 +824,7 @@ const T = {
   "ngo_btn": "Пожертвовать организации",
   "foot": "Наслаждайтесь Барселоной и берегите себя.",
   "sos_thanks": "Каждая помощь имеет значение",
-  "s_map": "Карта Барселоны",
+  "s_map": "Интерактивная карта Барселоны",
   "map_desc": "Места, проверенные лично вашим водителем. Рестораны, пляжи, что посмотреть, безопасность и другое.",
   "map_btn": "Открыть карту",
   "bizum": "Bizum",
@@ -857,7 +865,7 @@ const T = {
   "sos1": "حالات الطوارئ",
   "sos2": "الشرطة الوطنية",
   "sos3": "حرس المدينة",
-  "s_map": "خريطة برشلونة",
+  "s_map": "خريطة تفاعلية لبرشلونة",
   "map_desc": "أماكن تم التحقق منها واحدة تلو الأخرى بواسطة سائقك. المطاعم والشواطئ وما يجب رؤيته والأمان والمزيد.",
   "map_btn": "عرض الخريطة",
   "s_uber": "أوبر وسيارات الأجرة",
@@ -920,7 +928,7 @@ const T = {
   "ngo_btn": "団体に寄付する",
   "foot": "バルセロナを楽しみ、安全なご滞在を。",
   "sos_thanks": "すべての助けが重要です",
-  "s_map": "バルセロナの地図",
+  "s_map": "バルセロナのインタラクティブマップ",
   "map_desc": "運転手が一つずつ確認した場所。レストラン、ビーチ、見どころ、安全情報など。",
   "map_btn": "地図を見る",
   "bizum": "Bizum",
@@ -977,7 +985,7 @@ const T = {
   "ngo_btn": "向该机构捐款",
   "foot": "祝您在巴塞罗那玩得开心、平安顺利。",
   "sos_thanks": "每一份帮助都很重要",
-  "s_map": "巴塞罗那地图",
+  "s_map": "巴塞罗那互动地图",
   "map_desc": "由您的司机逐一核实的地点。餐厅、海滩、景点、安全提示等。",
   "map_btn": "查看地图",
   "bizum": "Bizum",
@@ -1034,7 +1042,7 @@ const T = {
   "ngo_btn": "向該機構捐款",
   "foot": "祝您在巴塞隆納玩得開心、平安順利。",
   "sos_thanks": "每一份幫助都很重要",
-  "s_map": "巴塞隆納地圖",
+  "s_map": "巴塞隆納互動地圖",
   "map_desc": "由您的司機逐一確認的地點。餐廳、海灘、景點、安全提示等。",
   "map_btn": "查看地圖",
   "bizum": "Bizum",
