@@ -166,6 +166,7 @@ footer .sig{font-family:var(--display);font-weight:700;letter-spacing:.14em;
 .caveat[data-t="sos_hint"]{font-size:20px;font-weight:800;color:#FF6266;line-height:1.35;text-align:center;margin-top:12px}
 button.pay[data-copy]{justify-content:center;flex-wrap:wrap}
 button.pay[data-copy] .bizum-number[hidden]{display:none}
+.revolut{background:#F5F7FB;color:#101319}.revolut-qr{display:block;width:160px;margin:12px auto 0}.revolut-qr img{display:block;width:100%;height:auto;border-radius:12px}
 </style>
 </head>
 <body>
@@ -284,6 +285,8 @@ button.pay[data-copy] .bizum-number[hidden]{display:none}
         <a class="btn btn-secondary pay" href="https://paypal.me/santiagotriguero" target="_blank" rel="noopener">
           <span data-t="paypal">PayPal</span><span class="pv">paypal.me/santiagotriguero</span>
         </a>
+        <a class="btn pay revolut" href="https://checkout.revolut.com/pay/114f1bc9-229a-4257-9754-ff6d1cfe53e4" target="_blank" rel="noopener"><span>Revolut</span><span aria-hidden="true">↗</span></a>
+        <a class="revolut-qr" href="https://checkout.revolut.com/pay/114f1bc9-229a-4257-9754-ff6d1cfe53e4" target="_blank" rel="noopener" aria-label="Revolut QR"><img src="revolut-qr.png" alt="Revolut QR" width="160" height="160" loading="lazy"></a>
       </div>
 
       <p class="hint" data-t="th_hint1">Env&iacute;alo como <strong>Amigos y familiares</strong> / <strong>Friends and family</strong> &mdash; as&iacute; no hay comisi&oacute;n.</p>
