@@ -164,7 +164,8 @@ footer .sig{font-family:var(--display);font-weight:700;letter-spacing:.14em;
   text-transform:uppercase;font-size:12px;color:var(--amber);margin-top:8px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .caveat[data-t="sos_hint"]{font-size:20px;font-weight:800;color:#FF6266;line-height:1.35;text-align:center;margin-top:12px}
-button.pay[data-copy]{justify-content:center}
+button.pay[data-copy]{justify-content:center;flex-wrap:wrap}
+button.pay[data-copy] .bizum-number[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -278,6 +279,7 @@ button.pay[data-copy]{justify-content:center}
       <div class="pays">
         <button class="btn btn-primary pay" data-copy="640236547">
           <span data-t="bizum">Bizum</span>
+          <span class="pv bizum-number" hidden aria-live="polite"></span>
         </button>
         <a class="btn btn-secondary pay" href="https://paypal.me/santiagotriguero" target="_blank" rel="noopener">
           <span data-t="paypal">PayPal</span><span class="pv">paypal.me/santiagotriguero</span>
@@ -291,7 +293,7 @@ button.pay[data-copy]{justify-content:center}
   <footer>
     <p data-t="foot"></p>
     <p class="sig">Travely</p>
-    <p style="margin-top:12px"><strong>Travelity App</strong></p>
+    <p style="margin-top:12px"><strong data-t="contact_email">Correo de contacto</strong></p>
     <p><a href="mailto:travelityapp@gmail.com" style="color:var(--amber)">travelityapp@gmail.com</a></p>
   </footer>
 
@@ -349,7 +351,8 @@ const T = {
   "sos1": "Emergencias",
   "sos2": "Policía Nacional",
   "sos3": "Guardia Urbana",
-  "sos_hint": "Toca el número para llamar directamente.",
+  "sos_hint": "En caso de emergencia, toca el número para llamar directamente.",
+  "contact_email": "Correo de contacto",
   "s_uber": "Uber y VTC",
   "uber": "Usa siempre Uber o un VTC con licencia: el conductor te lleva de forma segura y legal. <span class=\"warn\">No subas nunca a un vehículo sin licencia.</span>",
   "s_map": "Mapa interactivo de Barcelona",
@@ -406,7 +409,8 @@ const T = {
   "sos1": "Emergències",
   "sos2": "Policia Nacional",
   "sos3": "Guàrdia Urbana",
-  "sos_hint": "Toca el número per trucar directament.",
+  "sos_hint": "En cas d'emergència, toca el número per trucar directament.",
+  "contact_email": "Correu de contacte",
   "s_uber": "Uber i VTC",
   "uber": "Fes servir sempre Uber o un VTC amb llicència: el conductor et porta de manera segura i legal. <span class=\"warn\">No pugis mai a un vehicle sense llicència.</span>",
   "s_video": "El vídeo",
@@ -463,7 +467,8 @@ const T = {
   "sos1": "Emergency",
   "sos2": "National Police",
   "sos3": "Local Police",
-  "sos_hint": "Tap a number to call straight away.",
+  "sos_hint": "In an emergency, tap a number to call directly.",
+  "contact_email": "Contact email",
   "s_uber": "Uber &amp; VTC",
   "uber": "Always use Uber or a licensed VTC: the driver takes you safely and legally. <span class=\"warn\">Never get into an unlicensed vehicle.</span>",
   "s_map": "Interactive map of Barcelona",
@@ -520,7 +525,8 @@ const T = {
   "sos1": "Urgences",
   "sos2": "Police Nationale",
   "sos3": "Police Municipale",
-  "sos_hint": "Touchez le numéro pour appeler directement.",
+  "sos_hint": "En cas d'urgence, touchez le numéro pour appeler directement.",
+  "contact_email": "E-mail de contact",
   "s_uber": "Uber et VTC",
   "uber": "Utilisez toujours Uber ou un VTC agréé : le chauffeur vous conduit en toute sécurité et en toute légalité. <span class=\"warn\">Ne montez jamais dans un véhicule sans licence.</span>",
   "s_video": "La vidéo",
@@ -577,7 +583,8 @@ const T = {
   "sos1": "Notruf",
   "sos2": "Nationalpolizei",
   "sos3": "Stadtpolizei",
-  "sos_hint": "Tippe auf die Nummer, um direkt anzurufen.",
+  "sos_hint": "Tippe im Notfall auf die Nummer, um direkt anzurufen.",
+  "contact_email": "Kontakt-E-Mail",
   "s_uber": "Uber und VTC",
   "uber": "Nutze immer Uber oder einen lizenzierten VTC: Der Fahrer bringt dich sicher und legal ans Ziel. <span class=\"warn\">Steig nie in ein Fahrzeug ohne Lizenz.</span>",
   "s_video": "Das Video",
@@ -634,7 +641,8 @@ const T = {
   "sos1": "Emergenze",
   "sos2": "Polizia Nazionale",
   "sos3": "Polizia Locale",
-  "sos_hint": "Tocca il numero per chiamare subito.",
+  "sos_hint": "In caso di emergenza, tocca il numero per chiamare direttamente.",
+  "contact_email": "E-mail di contatto",
   "s_uber": "Uber e VTC",
   "uber": "Usa sempre Uber o un VTC autorizzato: l'autista ti porta in modo sicuro e legale. <span class=\"warn\">Non salire mai su un veicolo senza licenza.</span>",
   "s_video": "Il video",
@@ -691,7 +699,8 @@ const T = {
   "sos1": "Emergências",
   "sos2": "Polícia Nacional",
   "sos3": "Guarda Urbana",
-  "sos_hint": "Toque no número para ligar direto.",
+  "sos_hint": "Em caso de emergência, toque no número para ligar diretamente.",
+  "contact_email": "E-mail de contato",
   "s_uber": "Uber e VTC",
   "uber": "Use sempre Uber ou um VTC licenciado: o motorista te leva com segurança e dentro da lei. <span class=\"warn\">Nunca entre em veículo sem licença.</span>",
   "s_video": "O vídeo",
@@ -748,7 +757,8 @@ const T = {
   "sos1": "Noodgevallen",
   "sos2": "Nationale Politie",
   "sos3": "Stadspolitie",
-  "sos_hint": "Tik op het nummer om direct te bellen.",
+  "sos_hint": "Tik in een noodgeval op het nummer om direct te bellen.",
+  "contact_email": "Contact-e-mail",
   "s_uber": "Uber en VTC",
   "uber": "Gebruik altijd Uber of een VTC met vergunning: de chauffeur brengt je veilig en legaal. <span class=\"warn\">Stap nooit in een voertuig zonder vergunning.</span>",
   "s_video": "De video",
@@ -805,7 +815,8 @@ const T = {
   "sos1": "Экстренные службы",
   "sos2": "Национальная полиция",
   "sos3": "Городская полиция",
-  "sos_hint": "Нажмите на номер, чтобы позвонить сразу.",
+  "sos_hint": "В экстренной ситуации нажмите на номер, чтобы позвонить напрямую.",
+  "contact_email": "Контактная электронная почта",
   "s_uber": "Uber и VTC",
   "uber": "Всегда пользуйтесь Uber или лицензированным VTC: водитель довезёт вас безопасно и легально. <span class=\"warn\">Никогда не садитесь в машину без лицензии.</span>",
   "s_video": "Видео",
@@ -861,7 +872,8 @@ const T = {
   "fine_tours": "تنظيم أو الترويج لجولات سكر",
   "caveat": "يجب على الشرطة أن تحذرك قبل الغرامة؛ تفرض فقط إذا أصررت.",
   "s_sos": "إذا كنت بحاجة إلى مساعدة",
-  "sos_hint": "اضغط على الرقم للاتصال مباشرة.",
+  "sos_hint": "في حالة الطوارئ، اضغط على الرقم للاتصال مباشرة.",
+  "contact_email": "البريد الإلكتروني للتواصل",
   "sos1": "حالات الطوارئ",
   "sos2": "الشرطة الوطنية",
   "sos3": "حرس المدينة",
@@ -909,7 +921,8 @@ const T = {
   "sos1": "緊急通報",
   "sos2": "国家警察",
   "sos3": "市警察",
-  "sos_hint": "番号をタップするとそのまま発信できます。",
+  "sos_hint": "緊急時は番号をタップすると直接電話をかけられます。",
+  "contact_email": "お問い合わせメール",
   "s_uber": "Uber・VTC について",
   "uber": "必ず Uber か認可を受けた VTC を利用してください。安全かつ合法に目的地までお送りします。<span class=\"warn\">無認可の車には絶対に乗らないでください。</span>",
   "s_video": "動画",
@@ -966,7 +979,8 @@ const T = {
   "sos1": "紧急求助",
   "sos2": "国家警察",
   "sos3": "市政警察",
-  "sos_hint": "点击号码即可直接拨打。",
+  "sos_hint": "如遇紧急情况，点击号码即可直接拨打。",
+  "contact_email": "联系邮箱",
   "s_uber": "Uber 与 VTC",
   "uber": "请始终使用 Uber 或持牌 VTC：司机会安全合法地送您到达目的地。<span class=\"warn\">切勿乘坐无牌照车辆。</span>",
   "s_video": "视频",
@@ -1023,7 +1037,8 @@ const T = {
   "sos1": "緊急求助",
   "sos2": "國家警察",
   "sos3": "市政警察",
-  "sos_hint": "點擊號碼即可直接撥打。",
+  "sos_hint": "如遇緊急情況，點擊號碼即可直接撥打。",
+  "contact_email": "聯絡電郵",
   "s_uber": "Uber 與 VTC",
   "uber": "請始終使用 Uber 或持牌 VTC：司機會安全合法地送您到達目的地。<span class=\"warn\">切勿乘坐無牌照車輛。</span>",
   "s_video": "影片",
@@ -1095,6 +1110,11 @@ function apply(code){
 <script>
 document.querySelectorAll('[data-copy]').forEach(function(b){
   b.addEventListener('click', function(){
+    var number = b.querySelector('.bizum-number');
+    if(number){
+      number.textContent = b.dataset.copy.replace(/(\d{3})(?=\d)/g,'$1 ');
+      number.hidden = false;
+    }
     var t = document.createElement('textarea');
     t.value = b.dataset.copy;
     document.body.appendChild(t);
